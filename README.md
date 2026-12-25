@@ -32,7 +32,7 @@ To print the local URL without launching a browser, add `-no-browser`. By defaul
 ## Container (GHCR)
 
 The container image is published only to GitHub Container Registry:
-`ghcr.io/davralin/photoline-cdrom-reader:1.0.0`.
+`ghcr.io/davralin-hermes/photoline-cdrom-reader:1.0.0`.
 
 Set `PHOTOLINE_DATA_DIR` to the **external** directory containing `TextData.LST` and `Pictures/`, then start the service:
 
