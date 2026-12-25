@@ -1,6 +1,6 @@
 services:
   reader:
-    image: ghcr.io/davralin/photoline-cdrom-reader:1.0.0
+    image: ghcr.io/davralin-hermes/photoline-cdrom-reader:1.0.0
     command:
       - -data
       - /data

@@ -1,3 +1,3 @@
-module github.com/davralin/photoline-cdrom-reader
+module github.com/davralin-hermes/photoline-cdrom-reader
 
 go 1.24
